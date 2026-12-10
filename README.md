@@ -212,7 +212,7 @@ wrong for you, fork and retune `colors.toml` without guilt.
   Just public pixels arranged into an Omarchy theme — no money, no official
   product.
 - Wallhaven IDs used for key art: `d635q3`, `zyzd2j`, `qzjm5q`, `ogj9m9`,
-  `8o2rpk`, `rrox2q`.
+  `8o2rpk`.
 - Steam store shots (Beat Square, Chinatown plaza, Metro hadoken street, Genbu
   Temple clash, Luke/Jamie alley, Drive Impact paint, Blanka village, Dhalsim
   mandala) and the library hero pad were checked for HUD and title overlays
