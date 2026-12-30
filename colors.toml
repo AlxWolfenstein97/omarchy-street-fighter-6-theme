@@ -1,9 +1,9 @@
 mode = "dark"
 
-# Drive Impact pack — Drive-gauge magenta + hadoken cyan on Metro asphalt void.
+# Drive Impact pack — Drive Impact magenta + cyan on Metro asphalt void.
 # Loud accent for Limine / borders; pastel ANSI + lifted darker_background
 # for OmaVT/TTY (same slot split as Doom Eternal / Asphalt / HEV / Caged / KI / MGR / Stanley).
-accent = "#FF2D8A"
+accent = "#FB3FC4"
 selection = "#572845"
 muted = "#6A5868"
 
@@ -17,22 +17,22 @@ dark_foreground = "#8A7888"
 light_foreground = "#D4C4D0"
 bright_foreground = "#FFFFFF"
 
-hyprland_active_border = "rgba(FF2D8Aee) rgba(00E8FFee) 45deg"
+hyprland_active_border = "rgba(FB3FC4ee) rgba(1EEDE6ee) 45deg"
 hyprland_inactive_border = "rgba(4A3A60aa)"
 
 red = "#F87380"
-yellow = "#FBE48C"
+yellow = "#F5E08C"
 orange = "#FC9F64"
-green = "#85D893"
-cyan = "#00E8FF"
+green = "#B4EB2A"
+cyan = "#1EEDE6"
 blue = "#6F9EED"
-magenta = "#FF2D8A"
+magenta = "#FB3FC4"
 brown = "#8A5A48"
 
 bright_red = "#FA969F"
-bright_yellow = "#FCF0AD"
-bright_green = "#A2E4AF"
-bright_cyan = "#70F0FF"
+bright_yellow = "#F9EBB1"
+bright_green = "#CBF26E"
+bright_cyan = "#6FF4EF"
 bright_blue = "#93B3F3"
-bright_magenta = "#FF70B0"
+bright_magenta = "#FC7BD6"
 icon_mark = "#00E8FF"
