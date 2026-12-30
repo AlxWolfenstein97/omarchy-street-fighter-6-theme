@@ -48,6 +48,24 @@ Coming back to it later? Pick **Street Fighter 6** in **Appearance > Theme**.
 15 wallpapers come with the theme. Flip through them with
 **Appearance > Background**, or `omarchy theme bg next`.
 
+| # | Wallpaper |
+|---|---|
+| 0 | World Warriors, painted |
+| 1 | Times Square, Metro City style |
+| 2 | Chinatown plaza |
+| 3 | A Hadoken in a Metro City street |
+| 4 | Ryu and Chun-Li at Genbu Temple |
+| 5 | Luke and Jamie in an alley |
+| 6 | Drive Impact paint everywhere |
+| 7 | Blanka and Dhalsim in the village |
+| 8 | Dhalsim, the elephant and the mandala |
+| 9 | Cammy on purple paint |
+| a | Cammy by night in blue |
+| b | Cammy at King Street |
+| c | Cammy in brush strokes |
+| d | Juri in purple neon |
+| last | `omarchy.webp`: the OMARCHY wordmark in the theme's accent |
+
 Each wallpaper but the last starts with a short intro clip: the picture
 brightens in from dark and settles into place. The first one also has a calm
 loop, where the picture stays still and its lights slowly breathe.
@@ -58,8 +76,9 @@ with `omarchy theme bg intro disable`.
 **The last wall** is the same OMARCHY wordmark wall Omarchy's own stock themes
 ship as `omarchy.webp` (Catppuccin's, for example): Omarchy's `logo.svg` in
 `accent`, centered on `background`, at the same size and position. It's here
-for anyone who'd rather have plain colors that match the theme. It stays
-completely still: no intro, no loop.
+for anyone who'd rather have plain colors that match the theme. When you
+switch to it, a glance of light crosses the letters once, like on Omarchy's
+About screen. After that it stays completely still.
 
 ## There's more
 
@@ -183,7 +202,7 @@ palette of the Noctalia shell, where the itch to theme everything started.
 | `colors.toml` | The palette: the theme itself |
 | `keyboard.rgb` | Keyboard backlight color |
 | `backgrounds/` | Wallpapers |
-| `backgrounds/intros/` | One intro clip per wallpaper, named after it (all but the wordmark) |
+| `backgrounds/intros/` | One intro clip per wallpaper, named after it |
 | `backgrounds/loops/` | The looping clip for the first wallpaper |
 | `preview.png` | The picture in Omarchy's theme picker |
 | `icon.txt` / `logo.txt`, `about.txt` / `screensaver.txt` | About and screensaver text art |
