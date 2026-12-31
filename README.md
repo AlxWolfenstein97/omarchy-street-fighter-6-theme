@@ -64,6 +64,7 @@ Coming back to it later? Pick **Street Fighter 6** in **Appearance > Theme**.
 | b | Cammy at King Street |
 | c | Cammy in brush strokes |
 | d | Juri in purple neon |
+| logo | `omarchy-styled.webp`: the OMARCHY wordmark on paint splatters |
 | last | `omarchy.webp`: the OMARCHY wordmark in the theme's accent |
 
 Each wallpaper but the last starts with a short intro clip: paint splatters in
